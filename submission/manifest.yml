@@ -4,7 +4,7 @@
 sourcecode:
   type: git
   location:
-    origin: https://github.com/lades/Lateral.git
+    origin: https://github.com/lades/Lateral-Tetris.git
     commit_sha: COMMIT_SHA  # v1.0.0
 
 category: games
