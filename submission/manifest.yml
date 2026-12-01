@@ -5,7 +5,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/lades/Lateral.git
-    commit_sha: 2239678b0b799a04c3b371025241b4affcabf99e  # v1.0.0
+    commit_sha: COMMIT_SHA  # v1.0.0
 
 category: games
 
