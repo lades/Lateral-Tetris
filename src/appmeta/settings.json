@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "sound": {
+      "type": "enum",
+      "label": "Sound",
+      "description": "Music and effects, effects only (every move clicks), or silence.",
+      "default": "music",
+      "options": [
+        { "value": "music", "label": "Music and effects" },
+        { "value": "effects", "label": "Effects only" },
+        { "value": "off", "label": "Off" }
+      ]
+    },
+    "ghost": {
+      "type": "boolean",
+      "label": "Ghost piece",
+      "description": "A faint copy of the piece where it would land.",
+      "default": true
+    },
+    "reverse": {
+      "type": "boolean",
+      "label": "Reverse the wheel",
+      "description": "Off: turning clockwise moves the piece down the display.",
+      "default": false
+    }
+  }
+}

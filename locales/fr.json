@@ -1,0 +1,32 @@
+{
+  "description": "Des blocs qui tombent, couchés : le puits suit la barre, la molette déplace, OK tourne, START lâche.",
+  "settings": {
+    "format_version": 1,
+    "version": 1,
+    "fields": {
+      "sound": {
+        "type": "enum",
+        "label": "Son",
+        "description": "Musique et effets, effets seuls (chaque mouvement cliquette), ou silence.",
+        "default": "music",
+        "options": [
+          { "value": "music", "label": "Musique et effets" },
+          { "value": "effects", "label": "Effets seuls" },
+          { "value": "off", "label": "Muet" }
+        ]
+      },
+      "ghost": {
+        "type": "boolean",
+        "label": "Pièce fantôme",
+        "description": "Un reflet de la pièce là où elle atterrira.",
+        "default": true
+      },
+      "reverse": {
+        "type": "boolean",
+        "label": "Inverser la molette",
+        "description": "Non : tourner dans le sens horaire fait descendre la pièce sur l'écran.",
+        "default": false
+      }
+    }
+  }
+}

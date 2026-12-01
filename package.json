@@ -1,0 +1,16 @@
+{
+  "name": "lateral",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lateral: falling blocks on their side, for the BUSY Bar.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "busy-cli build",
+    "app:install": "busy-cli app install",
+    "test": "node tools/sim.mjs"
+  },
+  "devDependencies": {
+    "@busy-app/cli": "0.6.0"
+  }
+}

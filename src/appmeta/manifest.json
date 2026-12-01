@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "com.canett.lateral",
+  "name": "Lateral",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Falling blocks on their side: the well lies along the bar, the wheel moves, OK turns, START drops.",
+  "author": "Alexandre Lacan",
+  "heap_size_kib": 160
+}
