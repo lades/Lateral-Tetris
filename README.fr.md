@@ -25,6 +25,13 @@ paquet, et une version aux réglages en français (`dist/com.canett.lateral-fr.t
 
 Puis le sélecteur sur APPS, Lateral, OK. Firmware 1.3.1 ou suivant.
 
+## Ce que l'app change sur la barre
+
+- **Le témoin lumineux** clignote une fois : ambre pour un nouveau niveau, cyan pour quatre lignes d'un coup, jaune
+  pour un nouveau record, rouge pour une partie finie sans record.
+- **Le volume** : la molette, dans l'écran de pause, règle le volume de la barre elle-même ; il reste tel quel après
+  avoir quitté l'app. Rien d'autre n'est modifié.
+
 ## Les réglages
 
 - **Son** : musique et effets, effets seuls (chaque mouvement cliquette), muet.

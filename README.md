@@ -31,8 +31,11 @@ A long Back quits from anywhere (the firmware's own gesture).
   again. Soft drop 1 point a row, hard drop 2. A level every 10 lines; the fall speeds up from 1 s a row to
   near-instant around level 15.
 - The ceiling turns red and the music speeds up when the stack is within seven rows of it.
-- The best score stays on the bar between games. A new best, a four-line clear and a level up also flash the
-  bar's light.
+- The best score stays on the bar between games.
+- The bar's light flashes once: amber for a new level, cyan for four lines at once, yellow for a new best score,
+  red when a game ends without one.
+- The wheel in the pause screen sets the bar's own volume, which stays as set after leaving the app. Nothing else
+  on the bar is changed.
 - If a BUSY session takes the display, the game pauses itself.
 
 | | |
